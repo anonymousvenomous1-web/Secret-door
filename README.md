@@ -7,53 +7,68 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-## About Laravel
+# Kikii's Portfolio
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A professional portfolio website for Kikii, a full-stack web developer based in West Java. The application presents selected projects, describes Kiki's development approach, and provides a direct contact experience.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Overview
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+The portfolio is built with Laravel and Blade. It combines a responsive, data-driven project catalogue with working contact functionality, so visitors can browse the work and communicate without leaving the site.
 
-## Learning Laravel
+Key features include:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Project listings grouped by category
+- Detailed project information and direct links to live previews or source code
+- A responsive navigation and project browsing experience
+- A validated contact form with database storage and email notifications
+- Graceful handling when project data or the database is unavailable
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Project Catalogue
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Projects are stored in the database and displayed in a consistent format. Each entry can include a title, category, tagline, description, technology stack, architecture notes, key features, live URL, source URL, and featured status.
 
-## Agentic Development
+The seeded portfolio includes:
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+- **Paksadita Paksi** - a personal website with stories, projects, and a Spotify playlist
+- **Travelguard** - an accommodation and transport management application
+- **E-Lib** - a library management application
+
+## Technology
+
+- PHP 8.5
+- Laravel 13
+- Blade templates
+- Vite
+- Tailwind CSS
+- SQLite or another Laravel-supported database
+- PHPUnit
+
+## Getting Started
+
+Requirements:
+
+- PHP 8.3 or newer
+- Composer
+- Node.js and npm
+
+Install and start the application:
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+composer setup
+npm run dev
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+To seed the project catalogue:
 
-## Contributing
+```bash
+php artisan migrate
+php artisan db:seed
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Testing
 
-## Code of Conduct
+Run the application's test suite with:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-# First-porto
+```bash
+php artisan test
